@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Interactive conceptual wireframe for the ELA practitioner experience." />
+    <title>Practitioner experience — ELA</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body class="practitioner-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header shell">
+      <a class="wordmark" href="../index.html" aria-label="Embodied Learning Architecture home"><span class="wordmark-mark" aria-hidden="true">✦</span><span>ELA</span></a>
+      <a class="back-link" href="contribution.html">← The Contribution</a>
+    </header>
+
+    <main id="main-content" class="practitioner-shell shell">
+      <p class="eyebrow">Interactive conceptual wireframe</p>
+      <h1>Explore the practitioner experience.</h1>
+      <p class="practitioner-lede">A lightweight sketch of how a practitioner might move from context to pathways, arrangement and observation.</p>
+      <p class="wireframe-note">Illustrative pathway options — not dynamically generated recommendations.</p>
+
+      <nav class="wireframe-progress" aria-label="Wireframe screens">
+        <button class="progress-step is-current" type="button" data-screen="context" aria-current="step"><span>01</span> Context</button>
+        <button class="progress-step" type="button" data-screen="pathways"><span>02</span> Explore pathways</button>
+        <button class="progress-step" type="button" data-screen="arrange"><span>03</span> Arrange</button>
+        <button class="progress-step" type="button" data-screen="observe"><span>04</span> Observe</button>
+      </nav>
+
+      <section class="wireframe-screen is-visible" id="screen-context" data-screen-panel="context" aria-labelledby="context-title">
+        <div class="screen-heading"><p class="eyebrow">01 / Context</p><h2 id="context-title">Start with the situation.</h2><p>Name the conditions that matter to your practice.</p></div>
+        <form class="context-form" id="context-form">
+          <label>Context of application<input name="application" value="Employee onboarding" /></label>
+          <label>Who and what<textarea name="whoWhat" rows="2">New team members entering a shared working environment.</textarea></label>
+          <label>Objective<textarea name="objective" rows="2">Create a meaningful orientation experience.</textarea></label>
+          <label>Constraints<textarea name="constraints" rows="2" placeholder="Time, access, setting or other constraints"></textarea></label>
+          <label>Additional considerations<textarea name="considerations" rows="2" placeholder="Anything else to keep in view"></textarea></label>
+          <p class="field-note">Prepopulated with an employee onboarding example for illustration.</p>
+          <button class="wireframe-action" type="button" data-next="pathways">Explore pathways <span aria-hidden="true">→</span></button>
+        </form>
+      </section>
+
+      <section class="wireframe-screen" id="screen-pathways" data-screen-panel="pathways" aria-labelledby="pathways-title" hidden>
+        <div class="screen-heading"><p class="eyebrow">02 / Explore pathways</p><h2 id="pathways-title">Choose what could be in the experience.</h2><p>Select as many pathways as feel useful. You remain the editor.</p></div>
+        <div class="pathway-grid" role="group" aria-label="Illustrative pathway options">
+          <label class="pathway-option"><input type="checkbox" value="Narrative" /><span class="pathway-orb">Narrative</span></label>
+          <label class="pathway-option"><input type="checkbox" value="Scenario exploration" /><span class="pathway-orb">Scenario<br />exploration</span></label>
+          <label class="pathway-option"><input type="checkbox" value="Peer learning" /><span class="pathway-orb">Peer<br />learning</span></label>
+          <label class="pathway-option"><input type="checkbox" value="Movement and exploration" /><span class="pathway-orb">Movement +<br />exploration</span></label>
+          <label class="pathway-option"><input type="checkbox" value="Collaborative creation" /><span class="pathway-orb">Collaborative<br />creation</span></label>
+          <label class="pathway-option"><input type="checkbox" value="Reflection" /><span class="pathway-orb">Reflection</span></label>
+        </div>
+        <div class="wireframe-actions"><button class="wireframe-link" type="button" data-prev="context">← Back to context</button><button class="wireframe-action" type="button" data-next="arrange">Arrange selections <span aria-hidden="true">→</span></button></div>
+      </section>
+
+      <section class="wireframe-screen" id="screen-arrange" data-screen-panel="arrange" aria-labelledby="arrange-title" hidden>
+        <div class="screen-heading"><p class="eyebrow">03 / Arrange</p><h2 id="arrange-title">Make the shape your own.</h2><p>Reorder, remove or revisit your selections. Practitioner autonomy stays central.</p></div>
+        <div class="arrangement-board" aria-live="polite"><svg class="arrangement-lines" viewBox="0 0 700 220" aria-hidden="true"><path d="M55 110 C190 35 360 185 500 110 S635 65 680 110" /></svg><ol id="arrangement-list" class="arrangement-list"></ol></div>
+        <p id="arrangement-empty" class="empty-state" hidden>No pathways selected yet. Return to Explore pathways to choose one or more.</p>
+        <div class="wireframe-actions"><button class="wireframe-link" type="button" data-prev="pathways">← Revisit pathways</button><button class="wireframe-action" type="button" data-next="observe">Continue to observe <span aria-hidden="true">→</span></button></div>
+      </section>
+
+      <section class="wireframe-screen" id="screen-observe" data-screen-panel="observe" aria-labelledby="observe-title" hidden>
+        <div class="screen-heading"><p class="eyebrow">04 / Observe</p><h2 id="observe-title">Notice what emerges.</h2><p>Observation remains open-ended. This is a place to record, not to score.</p></div>
+        <div class="observation-grid">
+          <label>Immediate benefits<textarea rows="3" placeholder="What became possible right away?"></textarea></label>
+          <label>Short-term benefits<textarea rows="3" placeholder="What changed over the next few moments or sessions?"></textarea></label>
+          <label>Long-term benefits<textarea rows="3" placeholder="What may continue to develop over time?"></textarea></label>
+          <label>Emergent outcomes<textarea rows="3" placeholder="What was unexpected or newly visible?"></textarea></label>
+          <label>Practitioner observations<textarea rows="3" placeholder="What do you want to carry forward?"></textarea></label>
+        </div>
+        <p class="illustrative-note">Employee onboarding is the prepopulated illustrative context. This wireframe does not evaluate outcomes or generate recommendations.</p>
+        <div class="wireframe-actions"><button class="wireframe-link" type="button" data-prev="arrange">← Back to arrangement</button><button class="wireframe-action" type="button" data-next="context">Start another exploration <span aria-hidden="true">↺</span></button></div>
+      </section>
+    </main>
+
+    <footer class="site-footer shell"><span>ELA / 2026</span><span>Conceptual wireframe</span></footer>
+    <script>
+      (() => {
+        const state = { screen: 'context', selections: [] };
+        const screens = [...document.querySelectorAll('[data-screen-panel]')];
+        const progress = [...document.querySelectorAll('.progress-step')];
+        const selectionInputs = [...document.querySelectorAll('.pathway-option input')];
+        const contextForm = document.querySelector('#context-form');
+        const arrangementList = document.querySelector('#arrangement-list');
+        const arrangementEmpty = document.querySelector('#arrangement-empty');
+
+        function showScreen(name) {
+          state.screen = name;
+          screens.forEach((screen) => { const active = screen.dataset.screenPanel === name; screen.hidden = !active; screen.classList.toggle('is-visible', active); });
+          progress.forEach((step) => { const active = step.dataset.screen === name; step.classList.toggle('is-current', active); if (active) step.setAttribute('aria-current', 'step'); else step.removeAttribute('aria-current'); });
+          if (name === 'arrange') renderArrangement();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function renderArrangement() {
+          arrangementList.innerHTML = '';
+          arrangementEmpty.hidden = state.selections.length > 0;
+          state.selections.forEach((selection, index) => {
+            const item = document.createElement('li'); item.className = 'arrangement-item';
+            item.innerHTML = `<span class="arrangement-bubble">${index + 1}</span><span>${selection}</span><span class="arrangement-controls"><button type="button" data-move="up" data-index="${index}" aria-label="Move ${selection} earlier" ${index === 0 ? 'disabled' : ''}>↑</button><button type="button" data-move="down" data-index="${index}" aria-label="Move ${selection} later" ${index === state.selections.length - 1 ? 'disabled' : ''}>↓</button><button type="button" data-move="remove" data-index="${index}" aria-label="Remove ${selection}">×</button></span>`;
+            arrangementList.appendChild(item);
+          });
+        }
+
+        function syncSelections() { state.selections = selectionInputs.filter((input) => input.checked).map((input) => input.value); }
+        document.addEventListener('click', (event) => {
+          const next = event.target.closest('[data-next]'); const prev = event.target.closest('[data-prev]'); const step = event.target.closest('[data-screen]'); const move = event.target.closest('[data-move]');
+          if (next) { if (state.screen === 'pathways') syncSelections(); showScreen(next.dataset.next); }
+          if (prev) showScreen(prev.dataset.prev);
+          if (step) { if (state.screen === 'pathways') syncSelections(); showScreen(step.dataset.screen); }
+          if (move) { const index = Number(move.dataset.index); if (move.dataset.move === 'remove') state.selections.splice(index, 1); if (move.dataset.move === 'up' && index > 0) [state.selections[index - 1], state.selections[index]] = [state.selections[index], state.selections[index - 1]]; if (move.dataset.move === 'down' && index < state.selections.length - 1) [state.selections[index + 1], state.selections[index]] = [state.selections[index], state.selections[index + 1]]; selectionInputs.forEach((input) => { input.checked = state.selections.includes(input.value); }); renderArrangement(); }
+        });
+        contextForm.addEventListener('input', () => { /* Context values remain in the live form while screens change. */ });
+      })();
+    </script>
+  </body>
+</html>
